@@ -14,6 +14,11 @@ html:lang(ko) :is(h1,h2,h3){ word-break:keep-all }
 html:lang(ja) :is(h1,h2,h3){ line-break:strict; word-break:auto-phrase }
 :is(h1,h2,h3) .phrase{ display:inline-block; max-width:100%; vertical-align:baseline; text-wrap:balance }
 </style>
+<style id="ja-line-wrap">
+html[lang="ja"] :is(p,b,.card,.notice,.placeholder,.anniversary>div,.quote,.status,.facility-link,.footer .wrap,figcaption,.pillars span,.video-card span,.video-card small,.lb-caption,.gallery-item span){line-break:strict;word-break:auto-phrase;text-wrap:balance}
+html[lang="ja"] .program-list .facility-link{word-break:normal}
+html[lang="ja"] .footer .wrap>span{white-space:nowrap}
+</style>
 </head><body>
 <header class="top"><a class="brand" href="index.html">共生園<small>GONGSAENGWON · MOKPO</small></a><div class="right"><a class="back" href="index.html" data-t="back">공생원 사이트로</a><div class="langs" aria-label="언어 선택"><button class="active" data-lang="ko">한국어</button><button data-lang="ja">日本語</button><button data-lang="en">EN</button></div></div></header>
 <main>
