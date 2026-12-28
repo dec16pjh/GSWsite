@@ -32,6 +32,11 @@ html:lang(ko) :is(h1,h2,h3){ word-break:keep-all }
 html:lang(ja) :is(h1,h2,h3){ line-break:strict; word-break:auto-phrase }
 :is(h1,h2,h3) .phrase{ display:inline-block; max-width:100%; vertical-align:baseline; text-wrap:balance }
 </style>
+<style id="ja-line-wrap">
+html[lang="ja"] :is(p,b,.card,.notice,.placeholder,.anniversary>div,.quote,.status,.facility-link,.footer .wrap,figcaption,.pillars span,.video-card span,.video-card small,.lb-caption,.gallery-item span){line-break:strict;word-break:auto-phrase;text-wrap:balance}
+html[lang="ja"] .program-list .facility-link{word-break:normal}
+html[lang="ja"] .footer .wrap>span{white-space:nowrap}
+</style>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="#top">共生園<small>GONGSAENGWON · MOKPO</small></a><nav><a href="#story" data-t="navStory">이야기</a><a href="#history" data-t="navHistory">연혁</a><a href="#work" data-t="navWork">오늘의 활동</a><a href="#japan" data-t="navJapan">일본 활동</a><a href="#vision" data-t="navVision">K-복지 비전</a><a href="world-orphans-day.htm" data-t="navCampaign">세계 고아의 날</a><a href="#videos" data-t="navVideo">영상</a><a href="#visit" data-t="navVisit">방문·후원</a></nav><div class="langs" aria-label="언어 선택"><button class="active" data-lang="ko">한국어</button><button data-lang="ja">日本語</button><button data-lang="en">EN</button></div></header>
